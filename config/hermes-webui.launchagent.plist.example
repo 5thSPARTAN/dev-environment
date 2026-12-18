@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HERMES_AGENT_DIR</key>
+		<string>__HOME__/.hermes/hermes-agent</string>
+		<key>HERMES_HOME</key>
+		<string>__HOME__/.hermes</string>
+		<key>HERMES_WEBUI_DISABLE_LOCAL_VENV</key>
+		<string>1</string>
+		<key>HERMES_WEBUI_HOST</key>
+		<string>127.0.0.1</string>
+		<key>HERMES_WEBUI_PORT</key>
+		<string>8787</string>
+		<key>HERMES_WEBUI_PYTHON</key>
+		<string>__PYTHON__</string>
+		<key>HERMES_WEBUI_STATE_DIR</key>
+		<string>__HOME__/.hermes/webui</string>
+		<key>HOME</key>
+		<string>__HOME__</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+		<key>TMPDIR</key>
+		<string>__HOME__/.hermes/cache/scratch</string>
+	</dict>
+	<key>ExitTimeOut</key>
+	<integer>120</integer>
+	<key>KeepAlive</key>
+	<true/>
+	<key>Label</key>
+	<string>com.parantoux.hermes-webui</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>__PYTHON__</string>
+		<string>__HOME__/repos/hermes-webui/bootstrap.py</string>
+		<string>--foreground</string>
+		<string>--no-browser</string>
+		<string>--host</string>
+		<string>127.0.0.1</string>
+		<string>8787</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>__HOME__/.hermes/webui/launchd-stderr.log</string>
+	<key>StandardOutPath</key>
+	<string>__HOME__/.hermes/webui/launchd-stdout.log</string>
+	<key>ThrottleInterval</key>
+	<integer>15</integer>
+	<key>WorkingDirectory</key>
+	<string>__HOME__/repos/hermes-webui</string>
+</dict>
+</plist>

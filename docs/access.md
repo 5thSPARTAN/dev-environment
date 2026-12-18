@@ -14,7 +14,7 @@ Use Tailscale for private connectivity and ordinary OpenSSH with authorized clie
 ssh <server-user>@<server-private-address>
 ```
 
-Angle-bracket values are placeholders; do not paste the example unchanged. The real private-IP command was successfully tested from the Mac before and after maintenance. Laptop and phone access have not been retested.
+Angle-bracket values are placeholders; do not paste the example unchanged. The real private-IP command was successfully tested from the Mac before and after maintenance. Laptop and phone SSH access were not exercised by the assistant; the owner subsequently reported successful laptop SSH access.
 
 An IP address and a DNS alias may need separate known-hosts entries. Verify identity for the exact name you use; do not disable host-key checking to bypass a missing or changed entry.
 

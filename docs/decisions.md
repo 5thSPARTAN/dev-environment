@@ -14,6 +14,10 @@
 
 The owner authorized publication on their GitHub account. The public main branch begins with a reviewed, cleaned runbook. The earlier detailed audit commit is retained only on a local private-history branch and must not be pushed. Public documentation and future non-secret configuration live here; private inventory remains in the existing vault and local private records. Credentials belong outside both. Publication of this runbook does not expose or change server network access.
 
+## Browser assistant access implemented
+
+Restored the existing community Hermes WebUI on the personal-service Mac with private Tailscale HTTPS, unchanged application authentication/state, and a login-started, restart-supervised LaunchAgent. No replacement UI, new provider, package reinstall or development-host change. Host-side restart/auth-boundary checks passed; actual phone login/chat remains pending. See [browser UI runbook](hermes-browser-ui.md).
+
 ## Open proposals
 
 - Choose one daily editor/client and one persistent-session workflow after reviewing existing tools and the owner's candidate list.

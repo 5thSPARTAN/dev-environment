@@ -1,0 +1,14 @@
+# Defense in depth only; review all staged files and history before publishing.
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+credentials*
+auth.json
+private/
+backups/
+*.age

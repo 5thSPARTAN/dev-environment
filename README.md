@@ -13,7 +13,8 @@ This repository contains public documentation and will hold approved non-secret 
 
 - [Access](docs/access.md): connect manually and diagnose access problems.
 - [Operations and verification](docs/operations.md): observed baseline, maintenance, remaining recovery and workflow checks.
-- [Decisions](docs/decisions.md): adopted boundaries, proposals, and tool research.
+- [Decisions](docs/decisions.md): adopted boundaries and proposals.
+- [Tool research](docs/tool-research.md): candidate repositories, overlap, budget/privacy gates and initial recommendations.
 
 Private device/account inventory belongs in the owner's existing Obsidian vault, not this repository. Credentials, private keys, tokens, backup keys and recovery codes belong outside both repositories. Ignore patterns are a guardrail, not a secret scanner.
 

@@ -33,7 +33,7 @@ The owner will supply tools and concepts they have heard about. For each, record
 - ARM/Linux compatibility and installation/reversal impact.
 - A small real acceptance test before adopting it.
 
-No candidate list has been supplied in this discussion yet.
+Initial candidates have now been researched: Ponytail, OmniRoute, Graphify, Addy Osmani's agent-skills (assumed identity), gstack, pstack, Matt Pocock's skills and the unresolved Karpathy/astack attribution. See [tool research](tool-research.md). Recommendations are proposals; none of these candidates was installed by this research step.
 
 ## Evidence
 
